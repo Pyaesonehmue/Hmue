@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.netlify.shwemyanmartranslate",
+    "sha256_cert_fingerprints": [
+      "06:11:80:F3:CF:6E:33:EB:50:D8:5B:C0:49:A1:0E:26:13:B5:7F:17:0E:72:60:94:17:E1:F7:47:F1:EF:12:34"
+    ]
+  }
+}]
